@@ -8,7 +8,8 @@
 7.	Copy the ROMs you want in this list to the correspondent folder (in this example, roms/games1A). Remember that the default core is FB Alpha and not all ROMs may run OK.
 8.	Eject the USB disk safely and insert it in USB EXT of the CHA. Power on and select the list in the menus. Play!
 
-[See a video guide.](https://github.com/ChokoGroup/Choko-Hack-Automatic-Lists/blob/main/01%20-%20Video%20Guide%20-%20Download%20the%20pack%20and%20put%20ROMs%20in%20place.mkv) 
+[See the video guide.](https://github.com/ChokoGroup/Choko-Hack-Automatic-Lists/blob/main/01%20-%20Video%20Guide%20-%20Download%20the%20pack%20and%20put%20ROMs%20in%20place.mkv) 
+
 
 ## Create a new list and test games of mixed systems, and also using FB Neo core:
 9.	Repeat the steps 5 to 7 (using, for example, games1B).
@@ -17,17 +18,26 @@
 12.	Eject the USB disk safely and insert it in USB EXT of the CHA. Power on and select the list in the menus. Play! 
 Note: the pack include icons for thousands of parent ROMs. If one with the same name of the ROM is not found, you’ll see an image just saying “Game 01”, etc.
 
+[See the video guide.](https://github.com/ChokoGroup/Choko-Hack-Automatic-Lists/blob/main/02%20-%20Video%20Guide%20-%20Using%20ROMs%20from%20mixed%20systems%20and%20FB%20Neo%20core.mkv) 
+
+
 ## Change buttons profile for a game and add data to the games database (for example, 'Comix Zone'):
 13.	Go to the folder 'CHA Choko Games Lists' and open the correspondent *.txt (in this example, games1B.txt).
 14.	The very first character of each line is the buttons layout ('A', 'B', 'C', 'D' or 'E'). In this example we won’t change it because none is perfect and the game has an option to change buttons config that works.
 15.	You can edit more info, like the type of game, the year of release and the game’s full name. Look for the possible options and structure in the Choko Wiki page ( https://cha-choko-mod.fandom.com/wiki/Instructions ).
 16.	When done, you can add this line to the games database (games_all.txt) to reuse later (and share with others).
 
+[See the video guide.](https://github.com/ChokoGroup/Choko-Hack-Automatic-Lists/blob/main/03%20-%20Change%20buttons%20profile%20for%20a%20game%20and%20add%20data%20to%20the%20games%20database.mkv) 
+
+
 ## Activate 'diagnostic input', aka dipswitches:
 17.	Go to the folder 'CHA Choko Games Lists/patches' and create a folder correspondent to the list we want to use diagnostic input, aka dipswitches (in this example, games1A).
 18.	Copy the file 'capcom' from the folder 'games0A' into the folder created in the previous step.
 19.	If you want to use FB Neo core instead of FB Alpha core, you also have to copy one of the 'fbneo_libretro.so - patched to support both diagnostic input (Capcom) and UniBios (NeoGeo)' to the folder created in step 17 and rename it 'fba_libretro.so'.
 20.	Now when playing a game of this list in the CHA you call the diagnostic input menu by pressing 'Start' button for two seconds.
+
+[See the video guide.](https://github.com/ChokoGroup/Choko-Hack-Automatic-Lists/blob/main/04%20-%20Activate%20diagnostic%20input%2C%20aka%20dipswitches.mkv) 
+
 
 ## Customizing the carousel interface (imported from the SNK pack with Neo Geo UniBIOS v4.0 support):
 21.	Repeat the steps 5 to 7 with Neo Geo games (using, for example, games1D) – don’t forget 'neogeo.zip'.
@@ -36,3 +46,5 @@ Note: the pack include icons for thousands of parent ROMs. If one with the same 
 24.	Eject the USB disk safely and insert it in USB EXT of the CHA. Power on and you’ll the SNK logo replacing Capcom in the end of the boot animation. 
 25.	Now when playing a game of this list in the CHA you’ll see the UniBIOS boot screen that can be accessed by pressing A+B+C buttons (buttons are also changed to mimic the Neo Geo buttons).
 Note: During gameplay you’ll have to call the Insert + Start menu, then resume, and you’ll see the UniBIOS menu.
+
+[See the video guide.](https://github.com/ChokoGroup/Choko-Hack-Automatic-Lists/blob/main/05%20-%20Customizing%20the%20carousel%20interface%20(SNK%20pack%20with%20UniBIOS%20v4.0%20support).mkv) 
