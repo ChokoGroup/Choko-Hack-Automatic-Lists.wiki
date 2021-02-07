@@ -8,6 +8,8 @@
 7.	Copy the ROMs you want in this list to the correspondent folder (in this example, roms/games1A). Remember that the default core is FB Alpha and not all ROMs may run OK.
 8.	Eject the USB disk safely and insert it in USB EXT of the CHA. Power on and select the list in the menus. Play!
 
+[See a video guide.](https://github.com/ChokoGroup/Choko-Hack-Automatic-Lists/blob/main/01%20-%20Video%20Guide%20-%20Download%20the%20pack%20and%20put%20ROMs%20in%20place.mkv) 
+
 ## Create a new list and test games of mixed systems, and also using FB Neo core:
 9.	Repeat the steps 5 to 7 (using, for example, games1B).
 10.	Open the folder 'patches' and create the folder 'games1B' (not 'games1b').
